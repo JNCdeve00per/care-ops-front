@@ -1,0 +1,5 @@
+export { default as authApi } from './authApi'
+export { default as residenteApi } from './residenteApi'
+export { default as medicamentoApi } from './medicamentoApi'
+export { default as alertaApi } from './alertaApi'
+export { default as dashboardApi } from './dashboardApi'
